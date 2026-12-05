@@ -36,12 +36,12 @@
 </ul>
 
 <h2>Screenshots</h2>
-<!-- Add images to images/paysay/ named 1.jpg, 2.jpg, 3.jpg, 4.jpg. Missing ones stay hidden. -->
+<!-- Add images to images/paysay/ named 1.jpg or 1.png, 2, 3, 4. Missing ones stay hidden. -->
 <div class="gallery">
-<figure><img src="../images/paysay/1.jpg" alt="PaySay screenshot 1" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
-<figure><img src="../images/paysay/2.jpg" alt="PaySay screenshot 2" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
-<figure><img src="../images/paysay/3.jpg" alt="PaySay screenshot 3" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
-<figure><img src="../images/paysay/4.jpg" alt="PaySay screenshot 4" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
+<figure><img src="../images/paysay/1.jpg" alt="PaySay screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="../images/paysay/2.jpg" alt="PaySay screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="../images/paysay/3.jpg" alt="PaySay screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="../images/paysay/4.jpg" alt="PaySay screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
 </div>
 
 <!-- Optional links: remove the comment markers and set the real URLs.
