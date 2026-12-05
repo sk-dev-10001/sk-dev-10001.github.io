@@ -4,62 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zen Planner Staff | Somveer Kumar</title>
-<meta name="description" content="A fast, all-in-one mobile app for fitness and school staff to manage scheduling, payments, member engagement and daily operations. It is moving toward a single experience for both staff and members.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="A mobile app that gives fitness and school staff one place to manage scheduling, payments, member engagement and daily operations, with a roadmap toward a unified staff and member experience.">
+<meta property="og:title" content="Zen Planner Staff | Somveer Kumar">
+<meta property="og:description" content="A mobile app that gives fitness and school staff one place to manage scheduling, payments, member engagement and daily operations, with a roadmap toward a unified staff and member experience.">
+<link rel="canonical" href="https://sk-dev-10001.github.io/zenPlanner.html">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="project.css">
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="../index.html#projects">Back to portfolio</a>
+<a class="back" href="index.html#projects">Back to portfolio</a>
 <main>
 <h1>Zen Planner Staff</h1>
-<p class="meta">Daxko · SDE2 · Oct 2025 – Present</p>
-<p>A fast, all-in-one mobile app for fitness and school staff to manage scheduling, payments, member engagement and daily operations. It is moving toward a single experience for both staff and members.</p>
-
-<h2>What I did</h2>
+<p class="meta">SDE2 at Daxko, Oct 2025 to present</p>
+<p class="lead">A mobile app that gives fitness and school staff one place to manage scheduling, payments, member engagement and daily operations, with a roadmap toward a unified staff and member experience.</p>
+<h2>The problem</h2>
+<p>Studio and school staff juggle class schedules, billing and member communication across separate tools. Zen Planner Staff brings them into one fast mobile app for global fitness and wellness businesses.</p>
+<h2>My role</h2>
 <ul>
-<li>Built the cross-platform app with React Native, Expo and TypeScript, using Expo Router for file-based routing.</li>
-<li>Handled state and API workflows with Zustand, React Query and GraphQL.</li>
-<li>Used Cursor and Claude agents to generate strongly typed models from the API schema.</li>
-<li>Organised the code into routes, components, hooks, stores, utils, types and localization, with 90%+ Jest test coverage.</li>
-<li>Added Instana performance monitoring, Pendo user insights and Snyk vulnerability scanning, and automated builds and releases with Codemagic.</li>
+<li>Built the cross-platform iOS and Android app with React Native, Expo and TypeScript.</li>
+<li>Own the app architecture, API integration approach and quality tooling.</li>
 </ul>
-
+<h2>Architecture</h2>
+<p>File-based routing with Expo Router. Zustand holds client state and React Query manages server state over strongly typed models generated from OpenAPI, using Cursor-based agent workflows. Code is split into routes, components, hooks, stores, utils, types and localization so features stay isolated.</p>
 <h2>Tech stack</h2>
 <ul class="tags">
 <li>React Native</li>
 <li>Expo</li>
-<li>TypeScript</li>
 <li>Expo Router</li>
+<li>TypeScript</li>
 <li>Zustand</li>
 <li>React Query</li>
 <li>GraphQL</li>
+<li>OpenAPI</li>
+<li>Stripe</li>
+<li>OAuth 2.0</li>
 <li>Jest</li>
-<li>Codemagic</li>
+<li>Detox</li>
 <li>Instana</li>
 <li>Pendo</li>
 <li>Snyk</li>
+<li>Codemagic</li>
 </ul>
-
+<h2>Engineering challenges</h2>
+<ul>
+<li>Modelling recurring schedules and calendar integrations (rrule).</li>
+<li>Keeping API contracts and client types in sync as the backend evolves.</li>
+<li>Handling card payments and subscriptions safely in a mobile flow.</li>
+</ul>
+<h2>Key features</h2>
+<ul>
+<li>Scheduling and calendar integrations</li>
+<li>Payments with Stripe cards and subscriptions</li>
+<li>Member engagement and operations tools</li>
+<li>Sign-in with OAuth 2.0, Google and Apple</li>
+</ul>
+<h2>Impact</h2>
+<ul>
+<li>Test coverage above 80% with Jest and Detox.</li>
+<li>Performance monitoring with Instana, product insight with Pendo and vulnerability scanning with Snyk.</li>
+<li>Automated builds and releases through Codemagic.</li>
+</ul>
 <h2>Screenshots</h2>
-<!-- Add images to images/zenPlanner/ named 1.jpg or 1.png up to 10. Missing ones stay hidden. -->
+<!-- Put images in images/zenPlanner/ as 1.jpg or 1.png up to 10. Missing slots stay hidden. -->
 <div class="gallery">
-<figure><img src="../images/zenPlanner/1.jpg" alt="Zen Planner Staff screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/2.jpg" alt="Zen Planner Staff screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/3.jpg" alt="Zen Planner Staff screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/4.jpg" alt="Zen Planner Staff screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/5.jpg" alt="Zen Planner Staff screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/6.jpg" alt="Zen Planner Staff screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/7.jpg" alt="Zen Planner Staff screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/8.jpg" alt="Zen Planner Staff screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/9.jpg" alt="Zen Planner Staff screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/zenPlanner/10.jpg" alt="Zen Planner Staff screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/1.jpg" alt="Zen Planner Staff screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/2.jpg" alt="Zen Planner Staff screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/3.jpg" alt="Zen Planner Staff screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/4.jpg" alt="Zen Planner Staff screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/5.jpg" alt="Zen Planner Staff screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/6.jpg" alt="Zen Planner Staff screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/7.jpg" alt="Zen Planner Staff screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/8.jpg" alt="Zen Planner Staff screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/9.jpg" alt="Zen Planner Staff screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/zenPlanner/10.jpg" alt="Zen Planner Staff screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
 </div>
-
-<!-- Optional links: remove the comment markers and set the real URLs.
-<h2>Links</h2>
-<p class="links"><a href="https://play.google.com/store/apps/details?id=YOUR_APP_ID">Play Store</a><a href="https://github.com/sk-dev-10001/YOUR_REPO">GitHub</a></p>
--->
 </main>
 </div>
 </body>

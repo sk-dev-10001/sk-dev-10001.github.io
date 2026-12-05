@@ -3,57 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PaySay | Somveer Kumar</title>
-<meta name="description" content="Voice-enabled payments and digital currency apps (including CBDC) with advanced security and ML integration. Users can pay by speaking instead of typing.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<title>PaySay and CBDC | Somveer Kumar</title>
+<meta name="description" content="Voice-enabled payments and a digital currency (CBDC) app, built on the same Voice SDK as BHIM.">
+<meta property="og:title" content="PaySay and CBDC | Somveer Kumar">
+<meta property="og:description" content="Voice-enabled payments and a digital currency (CBDC) app, built on the same Voice SDK as BHIM.">
+<link rel="canonical" href="https://sk-dev-10001.github.io/paysay.html">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="project.css">
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="../index.html#projects">Back to portfolio</a>
+<a class="back" href="index.html#projects">Back to portfolio</a>
 <main>
-<h1>PaySay</h1>
-<p class="meta">CoffeeBeans for NPCI · SDE1 · Jan 2024 – Oct 2025</p>
-<p>Voice-enabled payments and digital currency apps (including CBDC) with advanced security and ML integration. Users can pay by speaking instead of typing.</p>
-
-<h2>What I did</h2>
+<h1>PaySay and CBDC</h1>
+<p class="meta">SDE1 at CoffeeBeans, for NPCI, Jan 2024 to Oct 2025</p>
+<p class="lead">Voice-enabled payments and a digital currency (CBDC) app, built on the same Voice SDK as BHIM.</p>
+<h2>The problem</h2>
+<p>Digital payments and Central Bank Digital Currency needed hands-free, secure interactions that could be reused across several NPCI products.</p>
+<h2>My role</h2>
 <ul>
-<li>Built voice-driven payment flows on top of the shared Voice SDK.</li>
-<li>Integrated ML features and security layers such as biometrics and SSL pinning.</li>
-<li>Worked on digital currency (CBDC) app features alongside the UPI team.</li>
+<li>Built the Voice SDK framework in SwiftUI and the Android Voice SDK and CBDC app in Kotlin Compose.</li>
+<li>Integrated the SDK into React Native apps such as PaySay.</li>
 </ul>
-
+<h2>Architecture</h2>
+<p>Native SDKs expose audio recording, text-to-speech, speech-to-text and model inference behind a small interface. On Android the SDK is an AAR using coroutines and Room; on iOS it is a SwiftUI framework using SwiftData, AVSpeechSynthesizer and AVAudioPlayer.</p>
 <h2>Tech stack</h2>
 <ul class="tags">
+<li>SwiftUI</li>
+<li>SwiftData</li>
+<li>Kotlin Compose</li>
+<li>Coroutines</li>
+<li>Room</li>
+<li>ML Kit</li>
+<li>TensorFlow Lite</li>
 <li>React Native</li>
-<li>Voice SDK</li>
-<li>ASR / TTS</li>
+<li>TTS</li>
+<li>STT</li>
 <li>LLM</li>
-<li>Biometric auth</li>
-<li>SSL pinning</li>
 <li>CBDC</li>
-<li>UPI</li>
 </ul>
-
+<h2>Engineering challenges</h2>
+<ul>
+<li>Designing one SDK interface that fits both iOS and Android.</li>
+<li>Running audio and ML work on device with responsive UI.</li>
+</ul>
+<h2>Key features</h2>
+<ul>
+<li>Voice-driven payment flows</li>
+<li>Reusable SDK packaging for other apps</li>
+<li>Digital currency app built in Kotlin Compose</li>
+</ul>
+<h2>Impact</h2>
+<ul>
+<li>The Voice SDK reduced integration effort by 70% across fintech applications.</li>
+</ul>
 <h2>Screenshots</h2>
-<!-- Add images to images/paysay/ named 1.jpg or 1.png up to 10. Missing ones stay hidden. -->
+<!-- Put images in images/paysay/ as 1.jpg or 1.png up to 10. Missing slots stay hidden. -->
 <div class="gallery">
-<figure><img src="../images/paysay/1.jpg" alt="PaySay screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/2.jpg" alt="PaySay screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/3.jpg" alt="PaySay screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/4.jpg" alt="PaySay screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/5.jpg" alt="PaySay screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/6.jpg" alt="PaySay screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/7.jpg" alt="PaySay screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/8.jpg" alt="PaySay screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/9.jpg" alt="PaySay screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/paysay/10.jpg" alt="PaySay screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/1.jpg" alt="PaySay and CBDC screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/2.jpg" alt="PaySay and CBDC screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/3.jpg" alt="PaySay and CBDC screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/4.jpg" alt="PaySay and CBDC screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/5.jpg" alt="PaySay and CBDC screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/6.jpg" alt="PaySay and CBDC screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/7.jpg" alt="PaySay and CBDC screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/8.jpg" alt="PaySay and CBDC screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/9.jpg" alt="PaySay and CBDC screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/paysay/10.jpg" alt="PaySay and CBDC screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
 </div>
-
-<!-- Optional links: remove the comment markers and set the real URLs.
-<h2>Links</h2>
-<p class="links"><a href="https://play.google.com/store/apps/details?id=YOUR_APP_ID">Play Store</a><a href="https://github.com/sk-dev-10001/YOUR_REPO">GitHub</a></p>
--->
 </main>
 </div>
 </body>

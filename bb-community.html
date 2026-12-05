@@ -4,25 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BB Community | Somveer Kumar</title>
-<meta name="description" content="A business education platform with community features, user profiles and activity feeds, available as mobile apps and on the web.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="A business education community platform with mobile apps and a React.js web interface.">
+<meta property="og:title" content="BB Community | Somveer Kumar">
+<meta property="og:description" content="A business education community platform with mobile apps and a React.js web interface.">
+<link rel="canonical" href="https://sk-dev-10001.github.io/bb-community.html">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="project.css">
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="../index.html#projects">Back to portfolio</a>
+<a class="back" href="index.html#projects">Back to portfolio</a>
 <main>
 <h1>BB Community</h1>
-<p class="meta">Bada Business · SDE · Sep 2021 – May 2022</p>
-<p>A business education platform with community features, user profiles and activity feeds, available as mobile apps and on the web.</p>
-
-<h2>What I did</h2>
+<p class="meta">Software Developer at Bada Business, Sep 2021 to May 2022</p>
+<p class="lead">A business education community platform with mobile apps and a React.js web interface.</p>
+<h2>The problem</h2>
+<p>Business learners needed a community space with live sessions, video and profiles, on mobile and web.</p>
+<h2>My role</h2>
 <ul>
-<li>Developed React Native apps with Redux and Jest tests.</li>
-<li>Integrated Zoom SDK, Firebase, MoEngage, FCM, WebView and ExoPlayer.</li>
-<li>Built responsive React.js interfaces for community features, profiles and activity feeds.</li>
+<li>Built features for the BB Community and ONE apps in React Native.</li>
+<li>Created React.js interfaces for community features, cards and user profiles.</li>
 </ul>
-
+<h2>Architecture</h2>
+<p>React Native apps with Redux state and Jest tests, wrapping native capabilities such as Zoom, ExoPlayer video and WebView content.</p>
 <h2>Tech stack</h2>
 <ul class="tags">
 <li>React Native</li>
@@ -33,28 +37,38 @@
 <li>Zoom SDK</li>
 <li>MoEngage</li>
 <li>FCM</li>
+<li>WebView</li>
 <li>ExoPlayer</li>
 </ul>
-
+<h2>Engineering challenges</h2>
+<ul>
+<li>Integrating third-party SDKs such as Zoom into app flows.</li>
+<li>Smooth lists and media playback with pagination.</li>
+</ul>
+<h2>Key features</h2>
+<ul>
+<li>Community feed and profiles</li>
+<li>Live sessions through the Zoom SDK</li>
+<li>Push notifications and in-app engagement</li>
+</ul>
+<h2>Impact</h2>
+<ul>
+<li>Delivered all assigned features on schedule as an early-career engineer.</li>
+</ul>
 <h2>Screenshots</h2>
-<!-- Add images to images/bb-community/ named 1.jpg or 1.png up to 10. Missing ones stay hidden. -->
+<!-- Put images in images/bb-community/ as 1.jpg or 1.png up to 10. Missing slots stay hidden. -->
 <div class="gallery">
-<figure><img src="../images/bb-community/1.jpg" alt="BB Community screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/2.jpg" alt="BB Community screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/3.jpg" alt="BB Community screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/4.jpg" alt="BB Community screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/5.jpg" alt="BB Community screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/6.jpg" alt="BB Community screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/7.jpg" alt="BB Community screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/8.jpg" alt="BB Community screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/9.jpg" alt="BB Community screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bb-community/10.jpg" alt="BB Community screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/1.jpg" alt="BB Community screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/2.jpg" alt="BB Community screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/3.jpg" alt="BB Community screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/4.jpg" alt="BB Community screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/5.jpg" alt="BB Community screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/6.jpg" alt="BB Community screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/7.jpg" alt="BB Community screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/8.jpg" alt="BB Community screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/9.jpg" alt="BB Community screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bb-community/10.jpg" alt="BB Community screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
 </div>
-
-<!-- Optional links: remove the comment markers and set the real URLs.
-<h2>Links</h2>
-<p class="links"><a href="https://play.google.com/store/apps/details?id=YOUR_APP_ID">Play Store</a><a href="https://github.com/sk-dev-10001/YOUR_REPO">GitHub</a></p>
--->
 </main>
 </div>
 </body>

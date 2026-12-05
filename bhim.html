@@ -3,59 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BHIM | Somveer Kumar</title>
-<meta name="description" content="India’s flagship UPI payments app, with 50M+ downloads. I worked on voice, ML and security features used by millions of people.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<title>BHIM: voice and ML features | Somveer Kumar</title>
+<meta name="description" content="India’s flagship UPI payments app, with 50M+ downloads. I owned the front end of its voice and ML features.">
+<meta property="og:title" content="BHIM: voice and ML features | Somveer Kumar">
+<meta property="og:description" content="India’s flagship UPI payments app, with 50M+ downloads. I owned the front end of its voice and ML features.">
+<link rel="canonical" href="https://sk-dev-10001.github.io/bhim.html">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="project.css">
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="../index.html#projects">Back to portfolio</a>
+<a class="back" href="index.html#projects">Back to portfolio</a>
 <main>
-<h1>BHIM</h1>
-<p class="meta">CoffeeBeans for NPCI · SDE1 · Jan 2024 – Oct 2025</p>
-<p>India’s flagship UPI payments app, with 50M+ downloads. I worked on voice, ML and security features used by millions of people.</p>
-
-<h2>What I did</h2>
+<h1>BHIM: voice and ML features</h1>
+<p class="meta">SDE1 at CoffeeBeans, for NPCI, Jan 2024 to Oct 2025</p>
+<p class="lead">India’s flagship UPI payments app, with 50M+ downloads. I owned the front end of its voice and ML features.</p>
+<h2>The problem</h2>
+<p>Typing payment details is slow and hard for many users. The goal was voice-driven payments that are fast, accurate and secure enough for a national payments app.</p>
+<h2>My role</h2>
 <ul>
-<li>Led voice and ML features: ASR, TTS and STT with LLM-driven voice commands.</li>
-<li>Implemented biometric authentication, face detection and SSL pinning for secure payments.</li>
-<li>Built a reusable Voice SDK that cut integration effort by 70% across fintech applications.</li>
-<li>Shipped payment features used by 50M+ users.</li>
+<li>Owned voice and ML features on the front end, working closely with the product team, backend team and data scientists.</li>
+<li>Implemented the security layer around them: biometrics, SSL pinning and encryption.</li>
 </ul>
-
+<h2>Architecture</h2>
+<p>A React Native and Redux app, extended with native modules. The Voice SDK was built as a SwiftUI framework for iOS and as an Android AAR in Kotlin Compose, wrapping audio capture, speech synthesis and ML inference so the same capability could be reused across apps.</p>
 <h2>Tech stack</h2>
 <ul class="tags">
 <li>React Native</li>
-<li>Kotlin</li>
-<li>Swift</li>
-<li>ASR / TTS / STT</li>
-<li>LLM</li>
-<li>Biometric auth</li>
-<li>SSL pinning</li>
+<li>Redux</li>
+<li>SwiftUI</li>
+<li>Kotlin Compose</li>
+<li>AVSpeechSynthesizer</li>
+<li>AVAudioPlayer</li>
+<li>ML Kit</li>
 <li>TensorFlow Lite</li>
-<li>UPI</li>
+<li>ASR</li>
+<li>TTS</li>
+<li>STT</li>
+<li>LLM</li>
+<li>SSL pinning</li>
+<li>Biometrics</li>
 </ul>
-
+<h2>Engineering challenges</h2>
+<ul>
+<li>Wake word detection and real-time audio handling on device.</li>
+<li>ML pre-processing, including sliding-window processing of audio.</li>
+<li>Face and liveness detection alongside payment-grade security requirements.</li>
+</ul>
+<h2>Key features</h2>
+<ul>
+<li>Voice commands for payments</li>
+<li>Biometric authentication</li>
+<li>Face and liveness detection</li>
+<li>Speech-to-text, text-to-speech and LLM-assisted flows</li>
+</ul>
+<h2>Impact</h2>
+<ul>
+<li>Features reached an app with 50M+ downloads.</li>
+<li>The reusable Voice SDK reduced integration effort by 70% across fintech applications.</li>
+</ul>
 <h2>Screenshots</h2>
-<!-- Add images to images/bhim/ named 1.jpg or 1.png up to 10. Missing ones stay hidden. -->
+<!-- Put images in images/bhim/ as 1.jpg or 1.png up to 10. Missing slots stay hidden. -->
 <div class="gallery">
-<figure><img src="../images/bhim/1.jpg" alt="BHIM screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/2.jpg" alt="BHIM screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/3.jpg" alt="BHIM screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/4.jpg" alt="BHIM screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/5.jpg" alt="BHIM screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/6.jpg" alt="BHIM screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/7.jpg" alt="BHIM screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/8.jpg" alt="BHIM screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/9.jpg" alt="BHIM screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
-<figure><img src="../images/bhim/10.jpg" alt="BHIM screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/1.jpg" alt="BHIM: voice and ML features screenshot 1" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/2.jpg" alt="BHIM: voice and ML features screenshot 2" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/3.jpg" alt="BHIM: voice and ML features screenshot 3" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/4.jpg" alt="BHIM: voice and ML features screenshot 4" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/5.jpg" alt="BHIM: voice and ML features screenshot 5" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/6.jpg" alt="BHIM: voice and ML features screenshot 6" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/7.jpg" alt="BHIM: voice and ML features screenshot 7" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/8.jpg" alt="BHIM: voice and ML features screenshot 8" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/9.jpg" alt="BHIM: voice and ML features screenshot 9" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
+<figure><img src="images/bhim/10.jpg" alt="BHIM: voice and ML features screenshot 10" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace('.jpg','.png')}else{this.closest('figure').hidden=true}"></figure>
 </div>
-
-<!-- Optional links: remove the comment markers and set the real URLs.
-<h2>Links</h2>
-<p class="links"><a href="https://play.google.com/store/apps/details?id=YOUR_APP_ID">Play Store</a><a href="https://github.com/sk-dev-10001/YOUR_REPO">GitHub</a></p>
--->
 </main>
 </div>
 </body>
