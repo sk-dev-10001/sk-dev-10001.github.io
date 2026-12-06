@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Somveer Kumar | Senior Mobile Engineer (React Native, Kotlin, Swift)</title>
-<meta name="description" content="Somveer Kumar is an SDE2 with 6 years of experience in React Native, TypeScript, Kotlin Compose and SwiftUI. Voice and ML features for BHIM (50M+ downloads), now building Zen Planner at Daxko.">
+<title>Somveer Kumar | Senior Software Engineer: Mobile, Web and Backend</title>
+<meta name="description" content="Somveer Kumar is an SDE2 with 6 years of experience in React Native, React.js, Node.js, TypeScript, Kotlin Compose and SwiftUI, plus AI automation for builds, reviews and Slack. Voice and ML features for BHIM (50M+ downloads), now building Zen Planner at Daxko.">
 <link rel="canonical" href="https://sk-dev-10001.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Somveer Kumar | Senior Mobile Engineer">
@@ -95,22 +95,46 @@ h3{font:700 1.2rem/1.3 var(--head)}
 .contact{text-align:left}.contact h2{font-size:clamp(2rem,4.6vw,3.2rem);max-width:18ch}
 footer{border-top:1px solid var(--line);padding:1.6rem 0 2.5rem;color:var(--mut);font-size:.95rem}
 @media (max-width:820px){.hero,.about,.explore,.stack,.projects,.wins,.three{grid-template-columns:1fr}.proj.big{grid-column:auto}.hero{padding-top:2.5rem}.photo{width:min(78%,300px);order:-1;justify-self:start}.tabs{flex-direction:row;flex-wrap:wrap}.job.key{margin-left:.9rem;padding-left:1.2rem}.job.key::before{left:-1.8rem}}
+
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;background:radial-gradient(40% 35% at 18% 12%,var(--glow),transparent 70%),radial-gradient(35% 30% at 85% 30%,color-mix(in srgb,var(--acc2) 14%,transparent),transparent 70%);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){body::before{animation:drift 22s ease-in-out infinite alternate}@keyframes drift{to{transform:translate3d(-3%,4%,0) scale(1.06)}}}
+h1{max-width:19ch}
+.range{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-bottom:4rem}
+.range a{text-decoration:none;padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--surf);transition:border-color .2s}
+.range a:hover{border-color:var(--acc)}.range b{font:800 1.05rem var(--head);display:block}.range span{color:var(--mut);font-size:.98rem;line-height:1.45;display:block;margin-top:.3rem}
+.badge{display:inline-block;font:700 .78rem var(--head);padding:.15rem .6rem;border-radius:999px;border:1px solid var(--acc2);color:var(--acc2);margin-bottom:.7rem}
+.proj.big.auto{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset,0 18px 50px -24px var(--glow)}
+.autogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+.autogrid div{background:var(--surf);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:14px;padding:1.1rem 1.2rem}
+.autogrid p{color:var(--mut);font-size:1.02rem;margin-top:.3rem}
+@media (max-width:820px){.range{grid-template-columns:1fr 1fr}}
+
+h1{background:linear-gradient(120deg,var(--ink) 40%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.proj,.autogrid div,.range a{position:relative;overflow:hidden;background:color-mix(in srgb,var(--surf) 78%,transparent);backdrop-filter:blur(8px)}
+.proj::before,.autogrid div::before,.range a::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),var(--glow),transparent 70%)}
+.proj:hover::before,.autogrid div:hover::before,.range a:hover::before{opacity:1}
+.autogrid{grid-template-columns:repeat(3,1fr)}.autogrid .wide{grid-column:span 3;border-left-color:var(--acc2)}
+.pipe{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem;margin:0 0 1.6rem;counter-reset:s}
+.pipe li{counter-increment:s;font:700 .92rem/1.3 var(--head);padding:.9rem .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surf);position:relative}
+.pipe li::before{content:counter(s);display:block;color:var(--acc);font-size:.8rem;margin-bottom:.3rem}
+@media (prefers-reduced-motion:no-preference){.pipe li{animation:lit 10s infinite}.pipe li:nth-child(2){animation-delay:2s}.pipe li:nth-child(3){animation-delay:4s}.pipe li:nth-child(4){animation-delay:6s}.pipe li:nth-child(5){animation-delay:8s}@keyframes lit{0%,18%{border-color:var(--acc);box-shadow:0 0 24px -6px var(--glow)}24%,100%{border-color:var(--line);box-shadow:none}}}
+@media (max-width:820px){.pipe,.autogrid{grid-template-columns:1fr}.autogrid .wide{grid-column:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="#top">Somveer Kumar</a>
-  <nav aria-label="Primary"><a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Primary"><a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#automation">Automation</a><a href="#contact">Contact</a></nav>
   <button id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button>
 </div></header>
 
 <main id="top">
 <div class="wrap hero">
   <div>
-    <p class="name rise">Somveer Kumar, SDE2 at Daxko</p>
-    <h1 class="rise">Mobile engineering for payments, voice and scale.</h1>
-    <p class="lede rise">Six years building production apps in React Native and Expo, with native Kotlin Compose and SwiftUI where the platform demands it. I owned voice and ML features in BHIM, India’s UPI app with 50M+ downloads, and now build the Zen Planner staff app at Daxko.</p>
-    <ul class="chips rise" aria-label="Primary expertise"><li>React Native and Expo</li><li>TypeScript</li><li>Kotlin and Jetpack Compose</li><li>Swift and SwiftUI</li><li>Voice and on-device ML</li></ul>
+    <p class="name rise">Somveer Kumar, SDE2 at Daxko. Mobile, web, backend</p>
+    <h1 class="rise">I build mobile, web and backend products, then automate the work around them.</h1>
+    <p class="lede rise">Six years shipping production apps in React Native and Expo, with native Kotlin Compose and SwiftUI where needed, React.js on the web and Node.js on the backend. I owned voice and ML features in BHIM (50M+ downloads), now build Zen Planner on mobile, tablet and kiosk at Daxko, and wire up AI automation for builds, reviews and Slack.</p>
+    <ul class="chips rise" aria-label="Primary expertise"><li>React Native and Expo</li><li>TypeScript</li><li>Kotlin and Jetpack Compose</li><li>Swift and SwiftUI</li><li>React.js</li><li>Node.js and MongoDB</li><li>AI automation</li></ul>
     <div class="cta rise">
       <a class="btn main" href="Somveer_Kumar_Resume.pdf" download>Download resume</a>
       <a class="btn" href="#contact">Contact me</a>
@@ -124,40 +148,54 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.5rem;color:var(--mut)
   </div>
 </div>
 
+
+<div class="wrap range" aria-label="Range of work">
+  <a href="#experience"><b>Mobile</b><span>React Native, Kotlin Compose, SwiftUI. Phone, tablet and kiosk.</span></a>
+  <a href="bijnis.html"><b>Web</b><span>React.js portals and community interfaces.</span></a>
+  <a href="lifely.html"><b>Backend</b><span>Node.js, Express and MongoDB: schemas, controllers, middleware.</span></a>
+  <a href="#automation"><b>Automation</b><span>Builds, coverage, merge requests, Slack and Jira.</span></a>
+</div>
+
 <section id="about"><div class="wrap">
   <h2>About</h2>
   <div class="about">
-    <p>I’m a mobile engineer with six years of production experience across fintech, SaaS, e-commerce and education. Most of my work is in React Native and Expo with TypeScript. When a feature needs native audio, on-device ML or tight platform integration, I build it in Kotlin with Jetpack Compose or Swift with SwiftUI and bring it back into the app.</p>
-    <p>At NPCI’s BHIM programme I owned the front end of voice and ML features, working with product, backend and data science teams. At Daxko I build the Zen Planner staff app for fitness and wellness businesses. I care about structure that stays maintainable: typed API models, clear module boundaries, serious test coverage, and monitoring that shows what users actually experience.</p>
+    <p>I’m a software engineer with six years of production experience across fintech, SaaS, e-commerce and education, mostly mobile, with React.js web work, a Node.js backend and two years of freelancing alongside. Most of my work is in React Native and Expo with TypeScript. When a feature needs native audio, on-device ML or tight platform integration, I build it in Kotlin with Jetpack Compose or Swift with SwiftUI and bring it back into the app.</p>
+    <p>At NPCI’s BHIM programme I owned the front end of voice and ML features, working with product, backend and data science teams. At Daxko I build the Zen Planner staff app for fitness and wellness businesses. I move fast from design to delivery, and I automate the repetitive parts of engineering. I care about structure that stays maintainable: typed API models, clear module boundaries, serious test coverage, and monitoring that shows what users actually experience.</p>
   </div>
 </div></section>
 
 <section id="experience"><div class="wrap">
   <h2>Experience</h2>
-  <p class="sub">Six years across five teams, from a research lab to a national payments platform.</p>
+  <p class="sub">Six years across five teams plus freelance work, from a research lab to a national payments platform.</p>
   <ul class="jobs">
-    <li class="job key"><h3>SDE2, Daxko</h3><p class="meta">Noida, Oct 2025 to present. Zen Planner Staff app</p>
+    <li class="job key"><h3>SDE2, Daxko</h3><p class="meta">Noida, Oct 2025 to present. Zen Planner on mobile, tablet and kiosk</p>
       <ul>
-        <li>Built the cross-platform app for iOS and Android on React Native, Expo and TypeScript, with Expo Router, Zustand and React Query for state and API workflows.</li>
+        <li>Build and own the app on mobile, tablet and kiosk, for iOS and Android, on React Native, Expo and TypeScript, with Expo Router, Zustand and React Query for state and API workflows.</li>
+        <li>Own features end to end, from design and development to delivery, with a focus on fast turnaround.</li>
+        <li>Built automation for merge request creation, merge request review, Slack notifications and build creation for Android, iOS and tablet, plus unit test automation aimed at 100% coverage.</li>
+        <li>Built a personal daily office work platform that tracks my routine and connects to calendar, Jira and Slack. See Automation below.</li>
         <li>Generate strongly typed API models from OpenAPI using Cursor-based agent workflows, which keeps the client and backend contracts aligned.</li>
         <li>Structured the codebase into routes, components, hooks, stores, utils, types and localization, and hold test coverage above 80% with Jest and Detox.</li>
         <li>Integrated Instana for performance monitoring, Pendo for product insights and Snyk for vulnerability scanning, with CI/CD and releases on Codemagic.</li>
         <li>Work on scheduling and calendars (rrule), Stripe payments and subscriptions, and OAuth 2.0, Google and Apple sign-in.</li>
       </ul>
       <ul class="chips"><li>React Native</li><li>Expo Router</li><li>TypeScript</li><li>Zustand</li><li>React Query</li><li>Jest</li><li>Detox</li><li>Codemagic</li></ul></li>
-    <li class="job key"><h3>SDE1, CoffeeBeans, for NPCI</h3><p class="meta">Hyderabad, Jan 2024 to Oct 2025. BHIM, PaySay, CBDC, Voice SDK</p>
+    <li class="job key"><h3>SDE1, CoffeeBeans, for NPCI</h3><p class="meta">Hyderabad, Jan 2024 to Oct 2025. BHIM, PaySay, CBDC, Voice SDK, QA Tools</p>
       <ul>
         <li>Owned the front end of voice and ML features for BHIM, India’s flagship UPI app with 50M+ downloads, working with product, backend and data science teams.</li>
         <li>Implemented biometric authentication, wake word detection, face and liveness detection, SSL pinning, and the ASR, TTS and STT pipeline with LLM integration in React Native and Redux.</li>
         <li>Built the Voice SDK framework in SwiftUI (audio recording, speech synthesis, SwiftData) and the Android Voice SDK and CBDC app in Kotlin Compose (coroutines, Room, ML Kit, TensorFlow Lite).</li>
+        <li>Built QA Tools, a React.js and Redux web application that gathers voice command data, analyses voice inputs and outputs, and generates reports.</li>
         <li>The reusable Voice SDK cut integration effort by 70% across fintech applications.</li>
         <li>Handled ML pre-processing, including sliding-window audio handling, and real-time transaction flows with strong encryption.</li>
       </ul>
-      <ul class="chips"><li>React Native</li><li>SwiftUI</li><li>Kotlin Compose</li><li>TensorFlow Lite</li><li>ML Kit</li><li>SSL pinning</li><li>Biometrics</li></ul></li>
+      <ul class="chips"><li>React Native</li><li>SwiftUI</li><li>Kotlin Compose</li><li>TensorFlow Lite</li><li>ML Kit</li><li>SSL pinning</li><li>Biometrics</li><li>React.js</li><li>Redux</li></ul></li>
     <li class="job"><h3>Senior React Native Developer, Bijnis</h3><p class="meta">New Delhi, May 2022 to Jan 2024</p>
       <p>Delivered four B2B apps (Retailer, RM, SM, Factory) on React Native with Redux and Saga: product and factory onboarding, FCM and APNs, Crashlytics, CleverTap, GraphQL, CodePush and store releases. Also built the Factory web portal in React.js.</p></li>
     <li class="job"><h3>Software Developer, Bada Business</h3><p class="meta">Delhi, Sep 2021 to May 2022</p>
       <p>Built the BB Community and ONE apps in React Native with Redux and Jest, integrating Zoom SDK, Firebase, MoEngage, WebView and ExoPlayer, plus React.js interfaces for community features and profiles.</p></li>
+    <li class="job"><h3>Freelance software developer</h3><p class="meta">About two years, alongside full-time roles</p>
+      <p><b>Carcility</b> (Dubai car services platform): React Native app for car services, parts and tracking. <b>Lifely</b> (DAO Studio): Node.js and Express backend with MongoDB (schema, controllers, middleware), plus minor tickets in the Flutter front end. <a href="carcility.html">Carcility</a> · <a href="lifely.html">Lifely</a></p></li>
     <li class="job"><h3>Full Stack Developer (Intern), CNDE Lab, IIT Madras</h3><p class="meta">May 2019 to Sep 2021</p>
       <p>Worked with PhD researchers and professors on Shorthand (a micro-blogging app), BlockTrack (blockchain healthcare tracking, with ML) and a Java Bitcoin wallet prototype.</p></li>
   </ul>
@@ -184,12 +222,29 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.5rem;color:var(--mut)
   <h2>Featured projects</h2>
   <p class="sub">Each page covers the problem, my role, the architecture and the stack.</p>
   <div class="projects">
-    <a class="proj big" href="bhim.html"><h3>BHIM: voice and ML for India’s UPI app</h3><p>Voice-driven payments with on-device ML, wake word and liveness detection, used inside an app with 50M+ downloads.</p><span class="more">Read the case study</span></a>
-    <a class="proj" href="zenPlanner.html"><h3>Zen Planner Staff</h3><p>Scheduling, payments and member engagement for fitness and school staff.</p><span class="more">Read the case study</span></a>
-    <a class="proj" href="paysay.html"><h3>PaySay and CBDC</h3><p>Voice payments and a digital currency app, with a reusable Voice SDK in SwiftUI and Kotlin.</p><span class="more">Read the case study</span></a>
-    <a class="proj" href="bijnis.html"><h3>Bijnis ecosystem</h3><p>Four B2B mobile apps and a React.js web portal for e-commerce.</p><span class="more">Read the case study</span></a>
-    <a class="proj" href="bb-community.html"><h3>BB Community</h3><p>Business education community app with video, Zoom and push.</p><span class="more">Read the case study</span></a>
-    <a class="proj" href="blocktrack.html"><h3>BlockTrack</h3><p>Blockchain healthcare tracking platform built at IIT Madras.</p><span class="more">Read the case study</span></a>
+    <a class="proj big" href="zenPlanner.html"><span class="badge">Daxko, current</span><h3>Zen Planner</h3><p>Scheduling, payments and member engagement on mobile, tablet and kiosk.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="bhim.html"><span class="badge">CoffeeBeans for NPCI</span><h3>BHIM: voice and ML for India’s UPI app</h3><p>Voice-driven payments with on-device ML, wake word and liveness detection, used inside an app with 50M+ downloads.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="paysay.html"><span class="badge">CoffeeBeans for NPCI</span><h3>PaySay and CBDC</h3><p>Voice payments and a digital currency app, with a reusable Voice SDK in SwiftUI and Kotlin.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="qa-tools.html"><span class="badge">CoffeeBeans for NPCI</span><h3>QA Tools for voice</h3><p>React.js and Redux web app that collects voice commands, analyses inputs and outputs, and generates reports.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="bijnis.html"><span class="badge">Bijnis</span><h3>Bijnis ecosystem</h3><p>Four B2B mobile apps and a React.js web portal for e-commerce.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="bb-community.html"><span class="badge">Bada Business</span><h3>BB Community</h3><p>Business education community app with video, Zoom and push.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="carcility.html"><span class="badge">Freelance</span><h3>Carcility</h3><p>React Native app for car services, parts and tracking.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="lifely.html"><span class="badge">Freelance, DAO Studio</span><h3>Lifely</h3><p>Node.js, Express and MongoDB backend with a Flutter front end.</p><span class="more">Read the case study</span></a>
+    <a class="proj" href="blocktrack.html"><span class="badge">CNDE Lab, IIT Madras</span><h3>BlockTrack</h3><p>Blockchain healthcare tracking platform built at IIT Madras.</p><span class="more">Read the case study</span></a>
+  </div>
+</div></section>
+
+<section id="automation"><div class="wrap">
+  <h2>AI automation and internal tools</h2>
+  <p class="sub">At Daxko I automate the repetitive parts of delivery, so a change moves from code to review to build to Slack without manual steps.</p>
+  <ol class="pipe" aria-label="Automated delivery flow"><li>MR created</li><li>MR reviewed</li><li>Unit tests, 100% coverage target</li><li>Builds: Android, iOS, tablet</li><li>Slack notified</li></ol>
+  <div class="autogrid">
+    <div class="wide"><h3>Daily office work platform</h3><p>A personal platform that tracks my daily routine and connects to calendar, Jira and Slack, so meetings, tickets and updates stay in sync.</p></div>
+    <div><h3>MR creation</h3><p>Raises merge requests with the change described.</p></div>
+    <div><h3>MR review</h3><p>Reviews merge requests and posts feedback.</p></div>
+    <div><h3>Slack notifications</h3><p>Posts build, review and status updates to Slack.</p></div>
+    <div><h3>Build creation</h3><p>Creates builds for Android, iOS and tablet.</p></div>
+    <div><h3>Unit test coverage</h3><p>Automation that generates and reports unit tests, aiming for 100% coverage.</p></div>
   </div>
 </div></section>
 
@@ -206,6 +261,8 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.5rem;color:var(--mut)
     <li><strong>80%+ test coverage</strong><span>Jest and Detox suites on Zen Planner at Daxko.</span></li>
     <li><strong>Native and cross-platform</strong><span>Shipped in React Native, Kotlin Compose and SwiftUI.</span></li>
     <li><strong>Four B2B apps and a web portal</strong><span>Delivered end to end at Bijnis, including store releases.</span></li>
+    <li><strong>Mobile, web and backend</strong><span>React Native, React.js and Node.js with MongoDB, in jobs and freelance work.</span></li>
+    <li><strong>2 years freelancing</strong><span>Carcility (React Native) and Lifely at DAO Studio (Node.js backend).</span></li>
     <li><strong>Research collaboration</strong><span>Built blockchain and ML products with PhD researchers at IIT Madras.</span></li>
     <li><strong>20+ open source projects</strong><span>React Native, blockchain and ML work on GitHub.</span></li>
     <li><strong>HackerRank certified</strong><span>Problem Solving, Data Structures, JavaScript and React.</span></li>
@@ -215,7 +272,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 2.5rem;color:var(--mut)
 
 <section id="contact" class="contact"><div class="wrap">
   <h2>Let’s talk about your mobile roadmap.</h2>
-  <p class="sub">I’m open to senior mobile roles. Email is the fastest way to reach me.</p>
+  <p class="sub">I’m open to senior mobile and full-stack roles. Email is the fastest way to reach me.</p>
   <div class="cta">
     <a class="btn main" href="mailto:sk.developer.10001@gmail.com">sk.developer.10001@gmail.com</a>
     <a class="btn" href="https://www.linkedin.com/in/somveer-kumar-320b9218b" rel="noopener">LinkedIn</a>
@@ -232,7 +289,9 @@ var S={"Mobile application development":["React Native","Expo","Android SDK","iO
 "React Native ecosystem":["Expo Router","React Navigation","TurboModules","Fabric","JSI","Codegen","Hermes","Metro","Reanimated","Hooks"],
 "iOS development":["Swift","SwiftUI","SwiftData","AVAudioPlayer","AVSpeechSynthesizer","Keychain","APNs","Xcode"],
 "Android development":["Kotlin","Jetpack Compose","Coroutines","Room","SharedPreferences","Keystore","ML Kit","Android Studio"],
-"Programming languages":["TypeScript","JavaScript (ES6+)","Kotlin","Swift","Java","Python"],
+"Programming languages":["TypeScript","JavaScript (ES6+)","Kotlin","Swift","Java","Python","Dart (basic)"],
+"Web and backend":["React.js","Redux","Node.js","Express.js","MongoDB","Schema design","Controllers and middleware","REST","Flutter (minor tickets)"],
+"AI automation":["Agent skills","Build automation","MR creation and review","Slack notifications","Android, iOS and tablet builds","Unit test coverage automation","Calendar and Jira integration"],
 "State and architecture":["Redux Toolkit","Redux Saga","Thunk","Context API","Zustand","React Query","MVVM","MVP","MVC","VIPER","Clean Architecture"],
 "Backend and API integration":["REST","GraphQL","OpenAPI","Firebase (Auth, Firestore, Functions)","OAuth 2.0","JWT","Stripe","Razorpay","Cashfree"],
 "AI/ML and voice":["ASR","TTS","STT","LLM integration","Wake word detection","Face and liveness detection","TensorFlow Lite","ML Kit","ML pre-processing"],
@@ -247,6 +306,7 @@ var T={"Monitoring and analytics":["Instana","Pendo","Sentry","Firebase Crashlyt
 "Build and release":["Codemagic","Fastlane","CodePush","GitHub Actions","Jenkins","Docker","App Store Connect","Google Play Console"],
 "IDEs and developer tools":["Xcode","Android Studio","Cursor","GitHub Copilot","Claude","Metro"],
 "Libraries and SDKs":["Zoom SDK","Mapbox","Google Maps","ExoPlayer","FCM","Stripe","SQLite","MMKV"]};
+document.querySelectorAll('.proj,.autogrid div,.range a').forEach(function(e){e.addEventListener('pointermove',function(v){var r=e.getBoundingClientRect();e.style.setProperty('--x',v.clientX-r.left+'px');e.style.setProperty('--y',v.clientY-r.top+'px')})});
 function chips(a){return '<ul class="chips">'+a.map(function(x){return "<li>"+x+"</li>"}).join("")+"</ul>"}
 function pick(box,items,render,i){var b=box.children;for(var k=0;k<b.length;k++)b[k].setAttribute("aria-pressed",k===i);render(i)}
 (function(){var k=Object.keys(S),tabs=document.getElementById("tabs"),p=document.getElementById("skillpanel");

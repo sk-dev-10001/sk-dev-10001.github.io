@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Schibsted+Grotesk:wght@500;700;800&display=swap");
-:root{--bg:#0f1b2d;--surf:#15243a;--surf2:#1b2d49;--line:#2a3d5f;--ink:#eaf0f8;--mut:#a3b3cb;--acc:#7cc4ff;--acc2:#ffc46b;--head:"Schibsted Grotesk","Segoe UI",system-ui,sans-serif;--body:"Newsreader",Georgia,serif}
-:root[data-theme="light"]{--bg:#f3f6fa;--surf:#fff;--surf2:#eaf0f8;--line:#d5dfec;--ink:#0f1b2d;--mut:#4f5f78;--acc:#1559c1;--acc2:#9a5600}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f6fa;--surf:#fff;--surf2:#eaf0f8;--line:#d5dfec;--ink:#0f1b2d;--mut:#4f5f78;--acc:#1559c1;--acc2:#9a5600}}
+:root{--bg:#0f1b2d;--surf:#15243a;--surf2:#1b2d49;--line:#2a3d5f;--ink:#eaf0f8;--mut:#a3b3cb;--acc:#7cc4ff;--acc2:#ffc46b;--glow:rgba(124,196,255,.22);--head:"Schibsted Grotesk","Segoe UI",system-ui,sans-serif;--body:"Newsreader",Georgia,serif}
+:root[data-theme="light"]{--bg:#f3f6fa;--surf:#fff;--surf2:#eaf0f8;--line:#d5dfec;--ink:#0f1b2d;--mut:#4f5f78;--acc:#1559c1;--acc2:#9a5600;--glow:rgba(21,89,193,.14)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f6fa;--surf:#fff;--surf2:#eaf0f8;--line:#d5dfec;--ink:#0f1b2d;--mut:#4f5f78;--acc:#1559c1;--acc2:#9a5600;--glow:rgba(21,89,193,.14)}}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font:400 1.125rem/1.75 var(--body)}
 a{color:var(--acc)}
@@ -19,3 +19,7 @@ p,ul{max-width:64ch}ul{padding-left:1.2rem}li{margin:.4rem 0}
 .gallery img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
 .theme{float:right;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.3rem .85rem;font:500 .9rem var(--head);cursor:pointer}
 @media (prefers-reduced-motion:no-preference){main{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateY(10px)}}}
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;background:radial-gradient(40% 35% at 18% 12%,var(--glow),transparent 70%),radial-gradient(35% 30% at 85% 30%,color-mix(in srgb,var(--acc2) 14%,transparent),transparent 70%);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){body::before{animation:drift 22s ease-in-out infinite alternate}@keyframes drift{to{transform:translate3d(-3%,4%,0) scale(1.06)}}}
+h1{background:linear-gradient(120deg,var(--ink) 40%,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tags li{backdrop-filter:blur(8px)}
